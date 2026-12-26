@@ -1,5 +1,7 @@
 # The Dharma One Author Studio
 
+Part 1 · The studio plan
+
 How existing books and recordings become new author-led experiences: a living persona who meets each subscriber inside the work, in the way that subscriber learns best.
 
 Prepared for: Dharma One (Dharma Limitless Inc.)
@@ -193,3 +195,5 @@ If a launch date is in view, a first launch set from the opening author could co
 Vinod Gowda is a visual artist and creative director with over 30+ years of professional experience in visual storytelling across film, animation, and digital media. He has worked with leading international studios and creative professionals, delivering work that blends concept development with practical, budget-conscious production methods. His career includes roles as Chief Creative Officer at Shaale, Creative Director of his own media lab, and Head of Content at QYUKI Digital Media (founded by Shekhar Kapur and A. R. Rahman), where he led original content development with both in-house and outsourced teams. Earlier positions include Pipeline Architect on a 2D feature film, Head of Animation Services, and Animator + Module Leader + Lecturer at Nanyang Polytechnic, Singapore.
 
 In production and post-production, he has architected full pipelines from script to screen, handled compositing, editing, and color grading on a feature-length 2D animated film (Captain Vidyut), and produced high-volume illustrated content (92 episodes delivered at one episode per day for All India Radio). He has also created stop-motion title sequences and directed award-winning work, including Best Director at FICCI BAF 2010 and a National Award for Best Visual Effects (as assistant VFX supervisor and compositor on the feature film Anji). Across these projects he has consistently built production systems, trained teams, and delivered technically reliable, high-quality output under tight schedules and limited resources.
+
+Continue to Part 2: the three-month demo phase.
