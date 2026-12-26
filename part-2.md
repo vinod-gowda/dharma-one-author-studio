@@ -129,18 +129,27 @@ Technical thresholds the demo should meet
 
 ## Effort
 
-A three-person demo crew for three months. Each person carries more than one job.
+The studio crew for the demo is three people. The technical team stays.
+
+**Studio crew**
 
 | Role | Focus | Load |
 |---|---|---|
-| Creative director | Persona, house style, book map, lessons, practices, conversation bounds, final judgement | Full time |
-| AI production lead | Persona pipeline, voice, video, live stack, demo app, memory, tool integration, hosting | Full time |
+| Creative director | Persona, house style, final judgement | Full time |
+| Learning designer / curator | Book map, lessons, practices, conversation bounds | Full time |
 | Producer / editor | Logistics, reviews, weekly demo, rights tracking, finish, sound, picture | Full time |
+
+**Technical team**
+
+| Role | Focus | Load |
+|---|---|---|
+| AI production lead | Persona pipeline, voice, video, live stack | Full time |
+| Prototype engineer | Demo app, memory, tool integration, hosting | Full time |
 | Reviewers | Language, well-being, fidelity | As needed |
 
-Three core people, plus reviewers.
+Three studio people, plus the technical team, plus reviewers.
 
-Indicative effort: about 36 person-weeks across the three months.
+Indicative effort: about 60 person-weeks across the three months.
 
 ---
 
@@ -149,7 +158,8 @@ Indicative effort: about 36 person-weeks across the three months.
 Figures are indicative, in US dollars, based on published December 2026 ranges. They are for planning. Kickoff should confirm live rates and set spend caps.
 
 **People · three months**
-- Three-person demo crew: 36,000–55,000
+- Studio crew of three: 36,000–55,000
+- Technical team: 24,000–37,000
 - Reviewers and specialist passes: 4,000–8,000
 
 **Tools, usage, and subscriptions · three months**
@@ -169,8 +179,8 @@ Figures are indicative, in US dollars, based on published December 2026 ranges. 
 **Demo total**
 - Tools, usage, and infra: about 8,400–19,300
 - Contingency, about 15%: 1,300–2,900
-- People and review: 40,000–63,000
-- **Three-month demo: about 50,000–85,000**
+- People and review: 64,000–100,000
+- **Three-month demo: about 74,000–122,000**
 
 The people cost is the main cost. The tool cost is the cost of learning what a session and a live minute really take.
 
