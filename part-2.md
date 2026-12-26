@@ -116,6 +116,7 @@ Named here by job. Specific vendors can be chosen at kickoff. The demo should st
 - **Live video.** Real-time likeness, lip sync, turn-taking, and interruption.
 - **Edit and sound.** Studio tools for cut, grade, mix, and immersive voice.
 - **Demo host.** Private web app, media storage, and delivery to phone.
+- **Hired cloud.** On-demand GPU hours, CPU workers, object storage, and a working disk for studio-side processing.
 - **Review.** Caption, consent, labelling, and a human sign-off queue.
 
 Technical thresholds the demo should meet
@@ -162,6 +163,9 @@ These figures are built from published December 2026 rates. They are planning nu
 - Figures exclude GST and other taxes.
 - A US freelance creative director alone, at $1,200–$1,500 a day, would cost about $72,000–$90,000 across three months. This budget holds only on the India basis.
 - Tools are costed from published unit prices: speech per character, video per second, live video per minute, models per million tokens, hosting per month.
+- Hardware is costed as a three-month rental of five crew workstations, plus two backup disks. Buying the machines would be a capital cost outside this operating total.
+- Hired cloud is costed separately from the managed voice, video, live, and model APIs. Those API prices already include the vendor’s GPU. The hired line is extra studio capacity: GPU hours, CPU workers, object storage, and a working disk.
+- Software is costed as edit seats, a finishing licence, and collaboration seats for the five-person crew.
 
 **People · monthly retainer, then three months**
 
@@ -192,16 +196,38 @@ Rate sources used: India senior creative-director retainers ₹2.5–4 lakh; ins
 - Prepared video generation, including retries: 1,200–7,500. December 2026 list prices for usable 720p output sit mostly around $0.09–$0.17 per second. 1080p often costs more. 40 finished minutes × 5 attempts × $0.09 is about $1,080. 80 finished minutes × 8 attempts × $0.17 is about $6,500, plus presenter renders.
 - Live conversation: 300–1,500. Managed live likeness lists at about $0.08–$0.35 per minute. Self-serve plans list at about $99 and $475 a month. Three months of the entry plan is about $300.
 - Language model, retrieval, and learner memory: 260–1,150. Mid-tier models list around $2–$3 per million input tokens and $8–$15 per million output tokens. Flagship models list around $4–$8 input and $20–$40 output. A small memory store lists at about $20–$50 a month.
-- Hosting, storage, and media delivery: 150–400. A professional app host lists at about $20–$40 a month. Object storage for a closed demo is small.
-- Edit, sound, and review subscriptions: 400–900. A full edit suite lists at about $70 a month per seat. A one-time finishing licence lists at about $295.
+- App host and media delivery: 150–400. A professional app host lists at about $20–$40 a month.
+
+**Hardware · three months**
+- Five crew workstations on a three-month rental: 1,210–2,240. India rental listings for a current creative laptop sit at about ₹7,500–₹13,900 a month. 5 × ₹7,500 × 3 is about $1,210. 5 × ₹13,900 × 3 is about $2,240. If the studio already owns these machines, this line can drop.
+- Two 2 TB backup disks for source masters: 710–1,040. Current India street prices sit at about ₹33,000–₹48,500 each.
+- Hardware: 1,920–3,280
+
+**Software · three months**
+- Edit and sound seats: 420–630. A full edit suite lists at about $70 a month per seat. Two seats for three months is about $420. Three seats is about $630.
+- Finishing licence: 295. A one-time finishing licence lists at about $295.
+- Collaboration seats for five people: 130–250. A starter collaboration seat lists at about $8.40 a month. A fuller seat lists at about $16.80.
+- Software: 845–1,175
+
+**Hired cloud · GPU, processor, storage · three months**
+- GPU hours: 130–1,760. Hired GPU lists at about $1.09 an hour for a 48 GB card, $2.09–$2.19 for an 80 GB card, and $2.89–$4.39 for a current high-end card. 120 hours × $1.09 is about $130. 400 hours × $4.39 is about $1,760. These hours cover embeddings, transcode, local tests, and fallback inference.
+- GPU working disk: 135–550. Persistent GPU storage lists at about $0.09 per GB a month. 500 GB × 3 months is about $135. 2 TB × 3 months is about $550.
+- Processor, CPU workers: 160–1,250. Hired CPU lists at about $0.07–$0.29 an hour. One always-on worker for 90 days is about $160. Two larger workers are about $1,250.
+- Object storage and closed-demo delivery: 55–220. Object storage lists at about $0.023 per GB a month. Half a terabyte to 2 TB across three months, plus a small delivery allowance, sits in this band.
+- Hired cloud: 480–3,780
 
 **Demo total**
-- Tools, usage, and infra: 2,510–12,250
-- Contingency, 15% of tools: 380–1,840
+- Usage tools: 1,960–10,950
+- App host: 150–400
+- Hardware: 1,920–3,280
+- Software: 845–1,175
+- Hired cloud: 480–3,780
+- Tools, hardware, software, and cloud: 5,355–19,585
+- Contingency, 15% of that group: 800–2,940
 - People and review: 29,880–55,260
-- **Three-month demo: about 33,000–69,000**
+- **Three-month demo: about 36,000–78,000**
 
-The people cost is still the main cost. The tool cost is tied to stated minutes, retries, and published unit prices. A US freelance crew would sit well above this range.
+The people cost is still the main cost. Hardware, software, and hired cloud are now in the total, with hours, seats, and unit prices shown. A US freelance crew would sit well above this range.
 
 ---
 
