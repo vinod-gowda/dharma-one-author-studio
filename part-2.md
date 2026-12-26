@@ -158,8 +158,9 @@ Indicative effort: about 60 person-weeks across the three months.
 These figures are built from published December 2026 rates. They are planning numbers, not a quote. Kickoff should confirm live vendor prices and set spend caps.
 
 **Cost basis**
-- People are costed as an India-based studio, on senior monthly retainers, converted at ₹93 to $1.
-- A US freelance crew for the same three months would cost several times more. This budget is valid only on the India basis.
+- People are costed as an India-based studio, on senior monthly retainers, converted at ₹93 to $1. The 25 December 2026 close was about ₹92.88.
+- Figures exclude GST and other taxes.
+- A US freelance creative director alone, at $1,200–$1,500 a day, would cost about $72,000–$90,000 across three months. This budget holds only on the India basis.
 - Tools are costed from published unit prices: speech per character, video per second, live video per minute, models per million tokens, hosting per month.
 
 **People · monthly retainer, then three months**
@@ -168,17 +169,17 @@ These figures are built from published December 2026 rates. They are planning nu
 |---|---|---|---|
 | Creative director, senior | 2,50,000–4,00,000 | 2,690–4,300 | 8,060–12,900 |
 | Learning designer / curator, senior | 90,000–1,50,000 | 970–1,610 | 2,900–4,840 |
-| Producer / editor, senior | 1,50,000–2,50,000 | 1,610–2,690 | 4,840–8,060 |
-| AI production lead, senior | 2,40,000–3,60,000 | 2,580–3,870 | 7,740–11,610 |
+| Producer / editor, senior | 1,20,000–2,50,000 | 1,290–2,690 | 3,870–8,060 |
+| AI production lead, senior | 2,40,000–5,00,000 | 2,580–5,380 | 7,740–16,130 |
 | Prototype engineer, mid to senior | 1,60,000–2,80,000 | 1,720–3,010 | 5,160–9,030 |
-| Reviewers, about 10 specialist days | — | — | 2,200–4,300 |
+| Reviewers, about 10 specialist days | 20,000–40,000 a day | — | 2,150–4,300 |
 
-- Studio crew of three: 15,800–25,800
-- Technical team: 12,900–20,600
-- Reviewers: 2,200–4,300
-- People and review: 30,900–50,700
+- Studio crew of three: 14,830–25,800
+- Technical team: 12,900–25,160
+- Reviewers: 2,150–4,300
+- People and review: 29,880–55,260
 
-Rate sources used: India creative-director retainers ₹2.5–4 lakh senior; instructional-design retainers ₹40,000–1,50,000, with senior course work toward the top; senior editor ₹65,000–1,30,000, lifted here because the role also carries producing; AI engineer ₹2.4–3.6 lakh senior, and ₹1.6–2.8 lakh for a mid-to-senior prototype engineer.
+Rate sources used: India senior creative-director retainers ₹2.5–4 lakh; instructional-design retainers ₹40,000–1,50,000, with this senior full-time role at the top of that band; senior video editor ₹65,000–1,30,000, while this role also produces, so it is costed on the published senior art-director band of ₹1.2–2.5 lakh; senior AI contract about ₹2.4–3.6 lakh, with senior freelance AI at ₹3–5 lakh, so the lead is costed across that full span; mid-to-senior prototype engineer ₹1.6–2.8 lakh; specialist review days at ₹20,000–40,000.
 
 **Tools · usage assumed for this demo**
 - Prepared speech: about 120–180 finished minutes, with retries, about 400,000–600,000 characters.
@@ -188,19 +189,19 @@ Rate sources used: India creative-director retainers ₹2.5–4 lakh senior; ins
 
 **Tools, usage, and subscriptions · three months**
 - Voice plan, speech, and transcription: 200–800. Speech lists at about $0.04–$0.08 per 1,000 characters. Transcription lists at about $0.20–$0.22 per hour. A professional voice plan lists at about $22–$99 a month.
-- Prepared video generation, including retries: 1,200–7,500. December 2026 list prices for usable 720p–1080p output sit mostly around $0.09–$0.17 per second. 40 finished minutes × 5 attempts × $0.09 is about $1,080. 80 finished minutes × 8 attempts × $0.17 is about $6,500, plus presenter renders.
-- Live conversation: 250–1,500. Managed live likeness lists at about $0.12–$0.35 per minute, plus a monthly plan of about $50–$400.
-- Language model, retrieval, and learner memory: 260–1,150. Mid-tier models list around $2–$10 per million input tokens and $10–$40 per million output tokens. A small memory store lists at about $20–$50 a month.
+- Prepared video generation, including retries: 1,200–7,500. December 2026 list prices for usable 720p output sit mostly around $0.09–$0.17 per second. 1080p often costs more. 40 finished minutes × 5 attempts × $0.09 is about $1,080. 80 finished minutes × 8 attempts × $0.17 is about $6,500, plus presenter renders.
+- Live conversation: 300–1,500. Managed live likeness lists at about $0.08–$0.35 per minute. Self-serve plans list at about $99 and $475 a month. Three months of the entry plan is about $300.
+- Language model, retrieval, and learner memory: 260–1,150. Mid-tier models list around $2–$3 per million input tokens and $8–$15 per million output tokens. Flagship models list around $4–$8 input and $20–$40 output. A small memory store lists at about $20–$50 a month.
 - Hosting, storage, and media delivery: 150–400. A professional app host lists at about $20–$40 a month. Object storage for a closed demo is small.
 - Edit, sound, and review subscriptions: 400–900. A full edit suite lists at about $70 a month per seat. A one-time finishing licence lists at about $295.
 
 **Demo total**
-- Tools, usage, and infra: 2,460–12,250
-- Contingency, 15% of tools: 370–1,840
-- People and review: 30,900–50,700
-- **Three-month demo: about 34,000–65,000**
+- Tools, usage, and infra: 2,510–12,250
+- Contingency, 15% of tools: 380–1,840
+- People and review: 29,880–55,260
+- **Three-month demo: about 33,000–69,000**
 
-The people cost is still the main cost. The tool cost is now tied to stated minutes, retries, and published unit prices. If the crew is hired on US freelance day rates, this total does not hold.
+The people cost is still the main cost. The tool cost is tied to stated minutes, retries, and published unit prices. A US freelance crew would sit well above this range.
 
 ---
 
