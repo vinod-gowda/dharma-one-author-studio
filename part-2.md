@@ -155,34 +155,52 @@ Indicative effort: about 60 person-weeks across the three months.
 
 ## Cost
 
-Figures are indicative, in US dollars, based on published December 2026 ranges. They are for planning. Kickoff should confirm live rates and set spend caps.
+These figures are built from published December 2026 rates. They are planning numbers, not a quote. Kickoff should confirm live vendor prices and set spend caps.
 
-**People · three months**
-- Studio crew of three: 36,000–55,000
-- Technical team: 24,000–37,000
-- Reviewers and specialist passes: 4,000–8,000
+**Cost basis**
+- People are costed as an India-based studio, on senior monthly retainers, converted at ₹93 to $1.
+- A US freelance crew for the same three months would cost several times more. This budget is valid only on the India basis.
+- Tools are costed from published unit prices: speech per character, video per second, live video per minute, models per million tokens, hosting per month.
+
+**People · monthly retainer, then three months**
+
+| Role | Monthly INR | Monthly USD | Three months USD |
+|---|---|---|---|
+| Creative director, senior | 2,50,000–4,00,000 | 2,690–4,300 | 8,060–12,900 |
+| Learning designer / curator, senior | 90,000–1,50,000 | 970–1,610 | 2,900–4,840 |
+| Producer / editor, senior | 1,50,000–2,50,000 | 1,610–2,690 | 4,840–8,060 |
+| AI production lead, senior | 2,40,000–3,60,000 | 2,580–3,870 | 7,740–11,610 |
+| Prototype engineer, mid to senior | 1,60,000–2,80,000 | 1,720–3,010 | 5,160–9,030 |
+| Reviewers, about 10 specialist days | — | — | 2,200–4,300 |
+
+- Studio crew of three: 15,800–25,800
+- Technical team: 12,900–20,600
+- Reviewers: 2,200–4,300
+- People and review: 30,900–50,700
+
+Rate sources used: India creative-director retainers ₹2.5–4 lakh senior; instructional-design retainers ₹40,000–1,50,000, with senior course work toward the top; senior editor ₹65,000–1,30,000, lifted here because the role also carries producing; AI engineer ₹2.4–3.6 lakh senior, and ₹1.6–2.8 lakh for a mid-to-senior prototype engineer.
+
+**Tools · usage assumed for this demo**
+- Prepared speech: about 120–180 finished minutes, with retries, about 400,000–600,000 characters.
+- Prepared video: about 40–80 finished minutes, with 5–8 generation attempts per finished minute.
+- Live conversation: about 400–800 build and demo minutes.
+- Model use: about 20–40 million tokens across mapping, lessons, and conversation.
 
 **Tools, usage, and subscriptions · three months**
-- Voice clone, speech, and transcription: 1,500–3,500
-- Prepared video generation, including retries: 4,000–9,000
-- Live conversation minutes for build and demo: 800–2,000
-- Language model, retrieval, and learner memory: 600–1,800
-- Hosting, storage, and media delivery: 900–1,800
-- Edit, sound, and review subscriptions: 600–1,200
-
-**Infra notes**
-- Prepared video is billed by the second. A finished minute often costs several generated minutes, because of retries.
-- Live video is billed by the conversation minute. Managed stacks cost more per minute, and save assembly time.
-- Voice is billed by characters or minutes. A professional clone usually needs a plan, then usage.
-- A small cloud host is enough for a closed demo. Catalogue scale would be a later costing.
+- Voice plan, speech, and transcription: 200–800. Speech lists at about $0.04–$0.08 per 1,000 characters. Transcription lists at about $0.20–$0.22 per hour. A professional voice plan lists at about $22–$99 a month.
+- Prepared video generation, including retries: 1,200–7,500. December 2026 list prices for usable 720p–1080p output sit mostly around $0.09–$0.17 per second. 40 finished minutes × 5 attempts × $0.09 is about $1,080. 80 finished minutes × 8 attempts × $0.17 is about $6,500, plus presenter renders.
+- Live conversation: 250–1,500. Managed live likeness lists at about $0.12–$0.35 per minute, plus a monthly plan of about $50–$400.
+- Language model, retrieval, and learner memory: 260–1,150. Mid-tier models list around $2–$10 per million input tokens and $10–$40 per million output tokens. A small memory store lists at about $20–$50 a month.
+- Hosting, storage, and media delivery: 150–400. A professional app host lists at about $20–$40 a month. Object storage for a closed demo is small.
+- Edit, sound, and review subscriptions: 400–900. A full edit suite lists at about $70 a month per seat. A one-time finishing licence lists at about $295.
 
 **Demo total**
-- Tools, usage, and infra: about 8,400–19,300
-- Contingency, about 15%: 1,300–2,900
-- People and review: 64,000–100,000
-- **Three-month demo: about 74,000–122,000**
+- Tools, usage, and infra: 2,460–12,250
+- Contingency, 15% of tools: 370–1,840
+- People and review: 30,900–50,700
+- **Three-month demo: about 34,000–65,000**
 
-The people cost is the main cost. The tool cost is the cost of learning what a session and a live minute really take.
+The people cost is still the main cost. The tool cost is now tied to stated minutes, retries, and published unit prices. If the crew is hired on US freelance day rates, this total does not hold.
 
 ---
 
