@@ -121,7 +121,7 @@ Studio crew of three, plus the technical team, plus reviewers. About 60 person-w
 Planning numbers from published December 2026 rates. Kickoff should confirm live prices and set spend caps.
 
 **Basis**
-- India studio, senior monthly retainers, ₹93 to $1. The 25 December 2026 close was about ₹92.88.
+- India studio, senior monthly retainers, shown in USD.
 - Figures exclude GST and other taxes.
 - A US freelance creative director alone, at $1,200–$1,500 a day, would cost about $72,000–$90,000 across three months. This budget holds on the India basis.
 - Hardware is a three-month rental of five workstations, plus two backup disks. Buying the machines is a capital cost outside this total.
@@ -129,14 +129,14 @@ Planning numbers from published December 2026 rates. Kickoff should confirm live
 
 **People · three months USD**
 
-| Role | Monthly INR | Three months USD |
+| Role | Monthly USD | Three months USD |
 |---|---|---|
-| Creative director, senior | 2,50,000–4,00,000 | 8,060–12,900 |
-| Learning designer / curator, senior | 90,000–1,50,000 | 2,900–4,840 |
-| Producer / editor, senior | 1,20,000–2,50,000 | 3,870–8,060 |
-| AI production lead, senior | 2,40,000–5,00,000 | 7,740–16,130 |
-| Prototype engineer, mid to senior | 1,60,000–2,80,000 | 5,160–9,030 |
-| Reviewers, about 10 days at ₹20,000–40,000 | — | 2,150–4,300 |
+| Creative director, senior | 2,690–4,300 | 8,060–12,900 |
+| Learning designer / curator, senior | 970–1,610 | 2,900–4,840 |
+| Producer / editor, senior | 1,290–2,690 | 3,870–8,060 |
+| AI production lead, senior | 2,580–5,380 | 7,740–16,130 |
+| Prototype engineer, mid to senior | 1,720–3,010 | 5,160–9,030 |
+| Reviewers, about 10 days at $215–$430 | — | 2,150–4,300 |
 
 - Studio: 14,830–25,800
 - Technical team: 12,900–25,160
@@ -159,8 +159,8 @@ People rates follow published India senior retainers for creative direction, ins
 - Usage tools, excluding host: 1,960–10,950
 
 **Hardware · three months**
-- Five workstations rented: 1,210–2,240. India listings about ₹7,500–₹13,900 a month. This line drops if the studio already owns the machines.
-- Two 2 TB backup disks: 710–1,040. India street prices about ₹33,000–₹48,500 each.
+- Five workstations rented: 1,210–2,240. About $81–$149 a month each. This line drops if the studio already owns the machines.
+- Two 2 TB backup disks: 710–1,040. About $355–$522 each.
 - Hardware: 1,920–3,280
 
 **Software · three months**
